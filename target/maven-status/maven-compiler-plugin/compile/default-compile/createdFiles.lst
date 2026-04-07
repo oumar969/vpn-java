@@ -1,0 +1,16 @@
+com\vpn\service\VpnService$IpUpdateCallback.class
+com\vpn\ui\MainWindow$1.class
+com\vpn\util\ConfigParser$OvpnConfig.class
+com\vpn\Main.class
+com\vpn\util\ConfigParser.class
+com\vpn\model\ConnectionLog.class
+com\vpn\service\NetworkService.class
+com\vpn\model\ConnectionState.class
+com\vpn\service\VpnService$VpnServiceListener.class
+com\vpn\util\AppConstants.class
+com\vpn\model\VPNServer.class
+com\vpn\service\VpnService.class
+com\vpn\service\NetworkService$IpCallback.class
+com\vpn\ui\MainWindow.class
+com\vpn\model\ConnectionProfile.class
+com\vpn\service\OpenVpnWrapper.class
